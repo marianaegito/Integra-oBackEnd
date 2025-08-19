@@ -1,0 +1,4 @@
+1° Criar a pasta do projeto
+2° Digitar no terminal: npm init -y 
+3° Criar o arquivo server: touch server.js 
+4° Instalar as dependências: npm install express
